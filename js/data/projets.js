@@ -90,6 +90,40 @@ Site.data.projets = {
       ]
     },
     {
+      id: "the-mix",
+      une: true,
+      couleur: "#f26a1b",
+      categorie: "web",
+      vignette: "web",
+      type: "Site vitrine · Restaurant · Rennes",
+      titre: "The Mix, le site d'un restaurant de shawarma à Rennes",
+      nomCourt: "The Mix",
+      resume: "Le site bilingue d'un restaurant de shawarma rue Saint-Hélier : carte complète, traiteur et commande en ligne, sur son propre nom de domaine themixrennes.fr.",
+      description: "The Mix, site vitrine bilingue du restaurant de shawarma The Mix (28 rue Saint-Hélier, Rennes), conçu et mis en ligne par Adebayo Moutalabi : carte, traiteur, commande, nom de domaine et référencement.",
+      intro: "The Mix est un restaurant de shawarma, falafels, grillades et poulet rôti au 28 rue Saint-Hélier, à Rennes, à deux pas de la gare. Avec l'accord du gérant, j'ai conçu son nouveau site et je l'ai mis en ligne sur son propre nom de domaine.",
+      probleme: "Le restaurant avait besoin d'un site à lui : montrer la carte et les prix à jour, permettre de commander en ligne ou par téléphone, présenter l'offre traiteur, et être trouvé sur Google quand on cherche un shawarma à Rennes.",
+      points: [
+        "Site statique en français et en anglais : accueil, carte complète (47 plats, filtres par catégorie), traiteur avec menu en PDF, mentions légales",
+        "Générateur en Node.js, sans framework : chaque page est construite à partir de fichiers de données (restaurant, carte, traiteur)",
+        "Bouton « Commander » : click & collect, Uber Eats, Deliveroo ou téléphone ; horaires et indication « ouvert / fermé » en direct",
+        "Animations avec GSAP, ScrollTrigger et Lenis, coupées si « réduire les animations » ; contenu lisible sans JavaScript ; photos en WebP",
+        "Référencement : données structurées du restaurant, questions fréquentes, sitemap, Google Search Console et changement d'adresse de github.io vers le .fr",
+        "Nom de domaine themixrennes.fr relié à GitHub Pages (DNS, HTTPS) et publication automatique par GitHub Actions à chaque modification"
+      ],
+      resultat: "Le site est en ligne sur themixrennes.fr depuis fin novembre 2026, en français et en anglais, avec la carte, le traiteur et la commande en ligne.",
+      techno: ["Node.js", "JavaScript", "GSAP", "Lenis", "GitHub Pages", "GitHub Actions", "Google Search Console"],
+      outils: ["GitHub Actions", "Git"],
+      page: "projets/the-mix/",
+      image: "assets/projets/the-mix-accueil.webp",
+      imageAlt: "Page d'accueil de themixrennes.fr : « Le shawarma que Rennes adore. »",
+      partage: "assets/projets/the-mix-partage.png",
+      imageTaille: [1200, 750],
+      liens: [
+        { url: "https://themixrennes.fr/", texte: "Voir le site" },
+        { url: "https://themixrennes.fr/carte/", texte: "Voir la carte" }
+      ]
+    },
+    {
       id: "continental-it",
       une: true,
       couleur: "#e07a3f",

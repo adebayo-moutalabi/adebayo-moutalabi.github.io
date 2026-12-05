@@ -11,6 +11,15 @@ https://adebayo-moutalabi.github.io (dépôt `adebayo-moutalabi/adebayo-moutalab
 - Aperçu (captures) avant chaque publication.
 - Après toute modification de `js/data/` : `node scripts/generer.js` (sinon la CI échoue).
 
+## v3.6 : nouvelle réalisation The Mix (05/12/2026)
+
+- **The Mix** ajouté en réalisation « à la une » (2e, après Nox) avec sa page `/projets/the-mix/` : site vitrine
+  bilingue du restaurant de shawarma The Mix (28 rue Saint-Hélier, Rennes), en ligne sur https://themixrennes.fr.
+- Contenu tiré du projet local `D:\Home\amoutalabi\Documents\the-mix-site` (README, REPRISE.md, DOMAINE.md) et du
+  site en ligne : aucun chiffre du restaurant (note Google, prix) repris dans la fiche.
+- Captures : `assets/projets/the-mix-accueil.webp` (1200 × 750) et `the-mix-partage.png` (1200 × 630), prises sur
+  le site en ligne le 05/12/2026. Page ajoutée à `lighthouserc.json`.
+
 ## v3.5.1 : correctif Parcours (12/11/2026)
 
 - En remplaçant les styles de la stack (v3.5), le bloc CSS de la section **Parcours** (historique Git) avait été
