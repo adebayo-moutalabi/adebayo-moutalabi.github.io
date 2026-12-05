@@ -19,6 +19,9 @@ https://adebayo-moutalabi.github.io (dépôt `adebayo-moutalabi/adebayo-moutalab
   site en ligne : aucun chiffre du restaurant (note Google, prix) repris dans la fiche.
 - Captures : `assets/projets/the-mix-accueil.webp` (1200 × 750) et `the-mix-partage.png` (1200 × 630), prises sur
   le site en ligne le 05/12/2026. Page ajoutée à `lighthouserc.json`.
+- ⚠️ **Exclusion temporaire** dans `lychee.toml` : `expo-ia.univ-rennes.fr` affiche « 403, accès temporairement
+  bloqué » (blocage côté Université de Rennes, constaté le 05/12/2026), ce qui bloquait la publication.
+  **À retirer dès que le site d'ExpoIA est rétabli.**
 
 ## v3.5.1 : correctif Parcours (12/11/2026)
 

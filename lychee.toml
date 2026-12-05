@@ -6,6 +6,8 @@ max_retries = 3
 timeout = 20
 # Ignorés : les adresses e-mail (invérifiables) et les liens vers ce site lui-même :
 # ils pointent vers la version pas encore déployée, scripts/verifier.js les contrôle sur les fichiers locaux.
-exclude = ["^mailto:", "^https://adebayo-moutalabi\\.github\\.io"]
+# TEMPORAIRE (05/12/2026) : expo-ia.univ-rennes.fr répond « 403, accès temporairement bloqué » à tout le monde
+# (blocage côté Université de Rennes). À RETIRER dès que le site d'ExpoIA est rétabli.
+exclude = ["^mailto:", "^https://adebayo-moutalabi\\.github\\.io", "^https://expo-ia\\.univ-rennes\\.fr"]
 # Le README contient http://localhost:8000 (serveur local) : on ignore les adresses locales.
 exclude_loopback = true
