@@ -42,6 +42,18 @@ Application de bureau pour Windows, réalisée pour l'OpenAI DevDay Community Ha
 - [Télécharger pour Windows](https://github.com/adebayo-moutalabi/nox/releases/latest)
 - [Voir le code](https://github.com/adebayo-moutalabi/nox)
 
+### The Mix, le site d'un restaurant de shawarma à Rennes
+
+The Mix est un restaurant de shawarma, falafels, grillades et poulet rôti au 28 rue Saint-Hélier, à Rennes, à deux pas de la gare. Avec l'accord du gérant, j'ai conçu son nouveau site et je l'ai mis en ligne sur son propre nom de domaine.
+
+- Problème : Le restaurant avait besoin d'un site à lui : montrer la carte et les prix à jour, permettre de commander en ligne ou par téléphone, présenter l'offre traiteur, et être trouvé sur Google quand on cherche un shawarma à Rennes.
+- Ce que j'ai fait : Site statique en français et en anglais : accueil, carte complète (47 plats, filtres par catégorie), traiteur avec menu en PDF, mentions légales ; Générateur en Node.js, sans framework : chaque page est construite à partir de fichiers de données (restaurant, carte, traiteur) ; Bouton « Commander » : click & collect, Uber Eats, Deliveroo ou téléphone ; horaires et indication « ouvert / fermé » en direct ; Animations avec GSAP, ScrollTrigger et Lenis, coupées si « réduire les animations » ; contenu lisible sans JavaScript ; photos en WebP ; Référencement : données structurées du restaurant, questions fréquentes, sitemap, Google Search Console et changement d'adresse de github.io vers le .fr ; Nom de domaine themixrennes.fr relié à GitHub Pages (DNS, HTTPS) et publication automatique par GitHub Actions à chaque modification
+- Résultat : Le site est en ligne sur themixrennes.fr depuis fin novembre 2026, en français et en anglais, avec la carte, le traiteur et la commande en ligne.
+- Stack : Node.js, JavaScript, GSAP, Lenis, GitHub Pages, GitHub Actions, Google Search Console
+- [Page du projet](https://adebayo-moutalabi.github.io/projets/the-mix/)
+- [Voir le site](https://themixrennes.fr/)
+- [Voir la carte](https://themixrennes.fr/carte/)
+
 ### Continental IT, le site d'un cabinet de cybersécurité à Cotonou
 
 Continental IT est un cabinet basé à Cotonou (Bénin) qui accompagne les organisations publiques et privées d'Afrique de l'Ouest en gouvernance des systèmes d'information, gestion des risques et cybersécurité (ISO/IEC 27001, EBIOS RM, formations certifiantes PECB).
