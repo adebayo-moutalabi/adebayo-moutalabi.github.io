@@ -13,7 +13,7 @@
 //
 // Lancer après chaque modification de js/data :   node scripts/generer.js
 // Vérifier sans rien écrire (utilisé par la CI) : node scripts/generer.js --verifier
-const SITE_URL = 'https://adebayo-moutalabi.github.io/';   // ← toujours terminée par « / »
+const SITE_URL = 'https://adebayomoutalabi.fr/';   // ← toujours terminée par « / »
 
 const fs = require('fs'), path = require('path'), vm = require('vm');
 const racine = path.resolve(__dirname, '..');

@@ -20,7 +20,7 @@ pipelines CI/CD, conteneurs et Kubernetes, cloud AWS, et agents IA qui réponden
 
 ### À voir
 
-- **[Mon portfolio](https://adebayo-moutalabi.github.io)** : un site statique dont chaque modification passe
+- **[Mon portfolio](https://adebayomoutalabi.fr)** : un site statique dont chaque modification passe
   par un pipeline GitHub Actions (validation HTML, liens cassés, audit Lighthouse) avant d'être déployée.
   [Code et pipeline](https://github.com/adebayo-moutalabi/adebayo-moutalabi.github.io).
 - **[ExpoIA](https://expo-ia.univ-rennes.fr/fr)** : site de l'exposition sur l'IA du Musée des Transmissions
@@ -30,4 +30,4 @@ De nouveaux projets Cloud, DevOps et IA arrivent ici au fil de leur mise en prod
 
 ### Me contacter
 
-[Portfolio](https://adebayo-moutalabi.github.io) · [LinkedIn](https://www.linkedin.com/in/adebayo-moutalabi/)
+[Portfolio](https://adebayomoutalabi.fr) · [LinkedIn](https://www.linkedin.com/in/adebayo-moutalabi/)

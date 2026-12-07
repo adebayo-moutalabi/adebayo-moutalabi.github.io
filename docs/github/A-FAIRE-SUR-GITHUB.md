@@ -16,14 +16,14 @@
 
 Le dépôt `adebayo-moutalabi/adebayo-moutalabi` existe et affiche le README de profil.
 Le modèle de départ reste dans [`README-profil.md`](README-profil.md). Pense à y ajouter **Nox** dans « À voir »
-(lien vers https://adebayo-moutalabi.github.io/projets/nox/ et https://get-nox.github.io), s'il n'y est pas déjà.
+(lien vers https://adebayomoutalabi.fr/projets/nox/ et https://get-nox.github.io), s'il n'y est pas déjà.
 Pour toute modification future : par git, via une pull request sur ce dépôt de profil (je peux la préparer).
 
 ## 2. Bio et liens (fait)
 
 Rappel des valeurs proposées, si tu veux comparer :
 - **Bio** : `Cloud, DevOps & IA · Kubernetes, CI/CD, AWS, agents IA · En recherche d'alternance M2 (sept. 2027)`
-- **Location** : `Rennes, France` · **Website** : `https://adebayo-moutalabi.github.io`
+- **Location** : `Rennes, France` · **Website** : `https://adebayomoutalabi.fr`
 - **Social accounts** : `https://www.linkedin.com/in/adebayo-moutalabi/`
 
 ## 3. Dépôts épinglés (à la main)
@@ -58,7 +58,7 @@ Page du dépôt `adebayo-moutalabi.github.io` → roue ⚙️ à droite de **Abo
 
 - **Description** :
   `Portfolio d'Adebayo Moutalabi, ingénieur Cloud, DevOps & IA. Site statique vérifié (HTML, liens, Lighthouse) et déployé par GitHub Actions.`
-- **Website** : cocher **Use your GitHub Pages website** (`https://adebayo-moutalabi.github.io`)
+- **Website** : `https://adebayomoutalabi.fr`
 - **Topics** : `portfolio` `devops` `cloud` `ci-cd` `github-actions` `github-pages` `lighthouse` `seo` `ai-agents` `static-site`
 
 ## 5. Récapitulatif

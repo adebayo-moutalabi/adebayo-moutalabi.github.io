@@ -3,4 +3,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://adebayo-moutalabi.github.io/sitemap.xml
+Sitemap: https://adebayomoutalabi.fr/sitemap.xml
