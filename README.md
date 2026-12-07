@@ -189,7 +189,7 @@ Pour une nouvelle catégorie de filtre : ajoutez-la dans `categories` du même f
 
 ## 5. Publier le site en ligne : le pipeline CI/CD
 
-Le site est publié sur <https://adebayo-moutalabi.github.io> par **GitHub Actions** (`.github/workflows/deploy.yml`).
+Le site est publié sur <https://adebayomoutalabi.fr> par **GitHub Actions** (`.github/workflows/deploy.yml`).
 
 **Le chemin d'une modification :**
 1. Travailler sur une **branche** (`git switch -c ma-modif`), commiter, pousser (`git push -u origin ma-modif`).

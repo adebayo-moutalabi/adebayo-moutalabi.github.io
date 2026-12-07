@@ -36,7 +36,7 @@ Application de bureau pour Windows, réalisée pour l'OpenAI DevDay Community Ha
 - Ce que j'ai fait : Application Electron pour Windows : une mascotte animée qui vit sur le bureau et parle en premier, avec un onboarding parlé de 5 questions en moins d'une minute ; Découpage d'une tâche en micro-étapes de 2 à 10 minutes, une seule affichée à la fois, avec un minuteur visible et 7 méthodes (Pomodoro, règle des 5 minutes, body doubling…) ; Voix temps réel avec l'API Realtime d'OpenAI en WebRTC : le processus principal crée un jeton éphémère, la clé n'est jamais exposée à l'interface ; les actions (minuteur, étape, ouverture d'une appli) passent par l'appel de fonctions ; Conversation et repli sans voix temps réel avec gpt-4o-mini ; Mémoire locale (profil, souvenirs, historique), secrets chiffrés sur le PC, surveillance de la fenêtre active uniquement avec l'accord de la personne ; Tableau de bord : étape en cours, étapes cochées, minutes de concentration sur 7 jours, historique ; Intégrations Google Agenda (iCal), Gmail (IMAP) et Telegram (bot relié par QR code) ; Tests de bout en bout automatisés qui jouent tout le parcours dans la vraie application, et installeur Windows en un clic
 - Résultat : Nox est téléchargeable gratuitement pour Windows 10 et 11 (installeur dans les Releases GitHub, version 1.4.0), en français et en anglais, avec un mode démo qui fonctionne sans clé OpenAI. Le code, le site de présentation et une vidéo de démonstration de 2 minutes sont publics.
 - Stack : Electron, JavaScript, OpenAI Realtime API, WebRTC, gpt-4o-mini, Function calling, IMAP, iCal, Telegram Bot API
-- [Page du projet](https://adebayo-moutalabi.github.io/projets/nox/)
+- [Page du projet](https://adebayomoutalabi.fr/projets/nox/)
 - [Voir le site](https://get-nox.github.io/)
 - [Regarder la vidéo (2 min)](https://get-nox.github.io/#video)
 - [Télécharger pour Windows](https://github.com/adebayo-moutalabi/nox/releases/latest)
@@ -50,7 +50,7 @@ The Mix est un restaurant de shawarma, falafels, grillades et poulet rôti au 28
 - Ce que j'ai fait : Site statique en français et en anglais : accueil, carte complète (47 plats, filtres par catégorie), traiteur avec menu en PDF, mentions légales ; Générateur en Node.js, sans framework : chaque page est construite à partir de fichiers de données (restaurant, carte, traiteur) ; Bouton « Commander » : click & collect, Uber Eats, Deliveroo ou téléphone ; horaires et indication « ouvert / fermé » en direct ; Animations avec GSAP, ScrollTrigger et Lenis, coupées si « réduire les animations » ; contenu lisible sans JavaScript ; photos en WebP ; Référencement : données structurées du restaurant, questions fréquentes, sitemap, Google Search Console et changement d'adresse de github.io vers le .fr ; Nom de domaine themixrennes.fr relié à GitHub Pages (DNS, HTTPS) et publication automatique par GitHub Actions à chaque modification
 - Résultat : Le site est en ligne sur themixrennes.fr depuis fin novembre 2026, en français et en anglais, avec la carte, le traiteur et la commande en ligne.
 - Stack : Node.js, JavaScript, GSAP, Lenis, GitHub Pages, GitHub Actions, Google Search Console
-- [Page du projet](https://adebayo-moutalabi.github.io/projets/the-mix/)
+- [Page du projet](https://adebayomoutalabi.fr/projets/the-mix/)
 - [Voir le site](https://themixrennes.fr/)
 - [Voir la carte](https://themixrennes.fr/carte/)
 
@@ -62,7 +62,7 @@ Continental IT est un cabinet basé à Cotonou (Bénin) qui accompagne les organ
 - Ce que j'ai fait : Création et enrichissement du site vitrine sous WordPress et Elementor ; Animations d'en-tête et effets au survol ; Pages de services et système de boutons ; Contenus des masterclasses et corrections éditoriales
 - Résultat : Le site est officiellement en ligne sur continentalit.org : accueil, services, à propos, équipe, masterclasses, contact et demande d'audit gratuit.
 - Stack : WordPress, Elementor
-- [Page du projet](https://adebayo-moutalabi.github.io/projets/continental-it/)
+- [Page du projet](https://adebayomoutalabi.fr/projets/continental-it/)
 - [Voir le site](https://continentalit.org/)
 
 ### ExpoIA, l'exposition sur l'IA du Musée des Transmissions
@@ -73,7 +73,7 @@ Projet confié dans le cadre du master Cloud & Réseaux de l'ISTIC (Université 
 - Ce que j'ai fait : Coordination technique entre les porteurs du projet et l'équipe de développement TIARe ; Développement sur Next.js 16, Payload CMS 3 et PostgreSQL ; Accessibilité (WCAG) et e-mails transactionnels avec React Email ; Contenus bilingues gérés dans le CMS ; Conception et développement du jeu Floriale
 - Résultat : Le site est en ligne sur expo-ia.univ-rennes.fr et le jeu Floriale y est jouable.
 - Stack : Next.js 16, Payload CMS 3, PostgreSQL, TypeScript, Tailwind, Framer Motion
-- [Page du projet](https://adebayo-moutalabi.github.io/projets/expoia/)
+- [Page du projet](https://adebayomoutalabi.fr/projets/expoia/)
 - [Voir le site](https://expo-ia.univ-rennes.fr/fr)
 - [Jouer à Floriale](https://expo-ia.univ-rennes.fr/fr/jeu/floriale)
 
@@ -115,7 +115,7 @@ Le site que vous lisez est aussi une démonstration : son code source est public
 
 ## Liens
 
-- [Portfolio](https://adebayo-moutalabi.github.io/)
+- [Portfolio](https://adebayomoutalabi.fr/)
 - [GitHub](https://github.com/adebayo-moutalabi)
 - [LinkedIn](https://www.linkedin.com/in/adebayo-moutalabi/)
 - [Code source et pipeline CI/CD de ce site](https://github.com/adebayo-moutalabi/adebayo-moutalabi.github.io)

@@ -1,7 +1,7 @@
 # Notes du portfolio : décisions, état, prochaines étapes
 
 Fichier de suivi tenu à jour à chaque session de travail sur le site
-https://adebayo-moutalabi.github.io (dépôt `adebayo-moutalabi/adebayo-moutalabi.github.io`).
+https://adebayomoutalabi.fr (dépôt `adebayo-moutalabi/adebayo-moutalabi.github.io`).
 
 ## Règles de travail
 
@@ -10,6 +10,19 @@ https://adebayo-moutalabi.github.io (dépôt `adebayo-moutalabi/adebayo-moutalab
   pull request, puis est fusionné dans `main` dès que la CI est verte, pour que la dernière version soit toujours en ligne.
 - Aperçu (captures) avant chaque publication.
 - Après toute modification de `js/data/` : `node scripts/generer.js` (sinon la CI échoue).
+
+## v3.7 : nom de domaine adebayomoutalabi.fr (07/12/2026)
+
+- Domaine **adebayomoutalabi.fr** acheté par Adebayo chez Hostinger le 07/12/2026 (même compte que themixrennes.fr).
+  Penser au renouvellement automatique : un domaine expiré peut être racheté par un tiers.
+- DNS chez Hostinger : 4 × A + 4 × AAAA GitHub Pages sur `@`, CNAME `www` → `adebayo-moutalabi.github.io`.
+  Ne pas toucher aux MX/TXT de messagerie (redirection mail pro, voir plus bas).
+- GitHub → Settings → Pages : Custom domain `adebayomoutalabi.fr`, Enforce HTTPS. L'ancienne adresse
+  `adebayo-moutalabi.github.io` redirige (301) vers le domaine, chemin conservé.
+- Code : `SITE_URL` dans `scripts/generer.js`, `lychee.toml` (exclusion du site lui-même), texte de l'image de
+  partage (`assets/partage.png` régénérée avec Chrome sans interface, Playwright n'étant pas installé), README et docs.
+- À faire à la main : Search Console (propriété « Domaine » + changement d'adresse), GitHub (profil, About,
+  README de profil), LinkedIn, CV. Détail dans `docs/NOM-DE-DOMAINE.md`.
 
 ## v3.6 : nouvelle réalisation The Mix (05/12/2026)
 
