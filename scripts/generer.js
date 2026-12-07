@@ -109,6 +109,8 @@ const avecPage = D.projets.liste.filter(p => p.page);
 const jsonld = {
   '@context': 'https://schema.org',
   '@graph': [
+    // Nom du site affiché par Google au-dessus des résultats (https://developers.google.com/search/docs/appearance/site-names)
+    { '@type': 'WebSite', '@id': P.site + '#site', url: P.site, name: P.prenom + ' ' + P.nomFamille, alternateName: ['Adebayo Moutalabi · Cloud, DevOps & IA', 'adebayomoutalabi.fr'], inLanguage: 'fr' },
     { '@type': 'ProfilePage', '@id': P.site + '#page', url: P.site, inLanguage: 'fr', mainEntity: { '@id': ID_PERSONNE } },
     personne,
     ...avecPage.map(realisation)
